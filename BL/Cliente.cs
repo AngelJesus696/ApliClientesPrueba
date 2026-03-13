@@ -35,13 +35,13 @@ namespace BL
                     else
                     {
                         result.ErrorMessage = "No se encontro ningun cliente";
-                        result.Correct = true;
+                        result.Correct = false;
                     }
                 }
             }
             catch (Exception e)
             {
-                result.Correct = true;
+                result.Correct = false;
                 result.ErrorMessage = e.Message;
             }
             return result;
@@ -70,13 +70,13 @@ namespace BL
                     else
                     {
                         result.ErrorMessage = "No se encontro ningun cliente";
-                        result.Correct = true;
+                        result.Correct = false;
                     }
                 }
             }
             catch (Exception e)
             {
-                result.Correct = true;
+                result.Correct = false;
                 result.ErrorMessage = e.Message;
             }
             return result;
@@ -96,13 +96,13 @@ namespace BL
                     else
                     {
                         result.ErrorMessage = "No se encontro ningun cliente";
-                        result.Correct = true;
+                        result.Correct = false;
                     }
                 }
             }
             catch (Exception e)
             {
-                result.Correct = true;
+                result.Correct = false;
                 result.ErrorMessage = e.Message;
             }
             return result;
@@ -122,13 +122,13 @@ namespace BL
                     else
                     {
                         result.ErrorMessage = "No se encontro ningun cliente";
-                        result.Correct = true;
+                        result.Correct = false;
                     }
                 }
             }
             catch (Exception e)
             {
-                result.Correct = true;
+                result.Correct = false;
                 result.ErrorMessage = e.Message;
             }
             return result;
@@ -148,13 +148,13 @@ namespace BL
                     else
                     {
                         result.ErrorMessage = "No se encontro ningun cliente";
-                        result.Correct = true;
+                        result.Correct = false;
                     }
                 }
             }
             catch (Exception e)
             {
-                result.Correct = true;
+                result.Correct = false;
                 result.ErrorMessage = e.Message;
             }
             return result;
